@@ -1,4 +1,4 @@
-This document describes the high-level architecture of Android applications created using this Template repository. It outlines the fundamental architectural patterns, components, and their relationships that form the structural foundation of applications built with this template. For specific implementation details about individual components, see [Component Structure](https://deepwiki.com/Vadym-Popovych24/Template/2.1-component-structure).
+This document describes the high-level architecture of Android applications created using this Template repository. It outlines the fundamental architectural patterns, components, and their relationships that form the structural foundation of applications built with this template. For specific implementation details about individual components, see [Component Structure](https://github.com/Vadym-Popovych24/Template/wiki/Component-Structure).
 
 ## Architectural Overview
 
