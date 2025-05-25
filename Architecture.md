@@ -17,3 +17,62 @@ The Template architecture is organized into distinct layers with specific respon
 
 ## Build Configuration Architecture
 The Template provides a structured approach to build configuration through Gradle files:
+
+<html>
+<body>
+<table>
+<tr>
+<td>Configuration File</td>
+<td>Purpose</td>
+<td>Key Components</td>
+</tr>
+
+<tr>
+<td>build.gradle (Project)</td>
+<td>Project-level configuration</td>
+<td>Plugin repositories, global properties</td>
+</tr>
+
+<tr>
+<td>build.gradle (Module)</td>
+<td>Module-level configuration</td>
+<td>Dependencies, SDK versions, build types</td>
+</tr>
+
+<tr>
+<td>settings.gradle</td>
+<td>Project settings</td>
+<td>Module inclusion, repository settings</td>
+</tr>
+
+<tr>
+<td>gradle.properties</td>
+<td>Gradle properties</td>
+<td>Build performance settings, system properties</td>
+</tr>
+</table>
+
+</body>
+</html>
+
+## Application Component Architecture
+An Android application built with this template consists of multiple interconnected components:
+![image](https://github.com/user-attachments/assets/5f30a613-9340-4a57-8651-eb16feeb5457)
+
+## Runtime Architecture
+The Template supports a standard Android application runtime architecture that manages component lifecycles and interactions:
+
+## Resource Architecture
+The Template organizes resources according to Android conventions with the following structure:
+![image](https://github.com/user-attachments/assets/9ebb4ec4-b624-485e-84a4-46b788100c26)
+
+## Dependency Management Architecture
+The Template implements a modular dependency management approach through the Gradle build system:
+![image](https://github.com/user-attachments/assets/509ef7c2-9791-47ae-bd29-44e4aac99319)
+
+## Summary
+The architecture provided by this Template establishes a foundation for developing Android applications with a clean, maintainable structure. It separates concerns across multiple layers, provides clear component organization, and follows Android platform conventions.
+
+The Template's minimal configuration, as indicated in the README, serves as a starting point that can be extended to implement more complex architectural patterns (such as MVVM, Clean Architecture, etc.) as the application requirements evolve.
+
+For detailed information about the individual components that make up this architecture, see [Component Structure](https://github.com/Vadym-Popovych24/Template/wiki/Component-Structure). For an understanding of the build process, see [Build Process](https://github.com/Vadym-Popovych24/Template/wiki/Build-Process).
