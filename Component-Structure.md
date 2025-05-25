@@ -1,1 +1,2 @@
-This document details
+This document details the primary components of an Android application and how they interact within the Template repository. It covers the core Android application building blocks, their hierarchical relationships, and communication patterns. For information about the Android build process, see [Build Process](https://github.com/Vadym-Popovych24/Template/wiki/Build-Process), and for specifics on Activity lifecycle management, see [Activity Lifecycle](https://github.com/Vadym-Popovych24/Template/wiki/Activity-Lifecycle).
+
