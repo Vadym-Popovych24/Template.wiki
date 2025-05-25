@@ -69,6 +69,7 @@ The diagram above shows the key lifecycle methods of an Activity and how they re
 ## Component Communication Patterns
 Android components interact with each other through well-defined communication mechanisms:
 ![image](https://github.com/user-attachments/assets/bcd68433-3ee2-4c31-8dbf-21292cfbc53d)
+
 Intents are messaging objects used to request actions from components. They can be explicit (targeting a specific component) or implicit (declaring a general action). The ContentResolver provides a unified interface for accessing data in Content Providers.
 
 ## Typical Component Structure in a Template
