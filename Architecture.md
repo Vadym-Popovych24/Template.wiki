@@ -22,9 +22,9 @@ The Template provides a structured approach to build configuration through Gradl
 <body>
 <table>
 <tr>
-<td>**Configuration File**</td>
-<td>**Purpose**</td>
-<td>**Key Components**</td>
+<td><b>Configuration File</b></td>
+<td><b>Purpose</b></td>
+<td><b>Key Components</b></td>
 </tr>
 
 <tr>
