@@ -16,8 +16,8 @@ The template includes essential configuration files that define the application'
 <body>
 <table>
 <tr>
-<td>File </td>
-<td>Purpose</td>
+<td><b>File</b></td>
+<td><b>Purpose</b></td>
 </tr>
 
 <tr>
