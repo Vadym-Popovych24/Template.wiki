@@ -10,10 +10,10 @@ The four main Android component types each have distinct responsibilities within
 <body>
 <table>
 <tr>
-<td>Component</td>
-<td>Primary Responsibility</td>
-<td>Lifecycle Management</td>
-<td>Usage in Templates</td>
+<td><b>Component</b></td>
+<td><b>Primary Responsibility</b></td>
+<td><b>Lifecycle Management</b></td>
+<td><b>Usage in Templates</b></td>
 </tr>
 
 <tr>
