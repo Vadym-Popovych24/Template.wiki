@@ -1,0 +1,1 @@
+This document provides step-by-step instructions for using the Template repository to jumpstart your Android application development. It covers how to clone the template, set up your development environment, configure the project for your specific application, and begin development.
