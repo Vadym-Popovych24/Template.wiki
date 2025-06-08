@@ -2,6 +2,7 @@
 
 ## Template in Android Development Workflow
 The Template repository serves as the initial step in the Android development process, providing the foundation upon which custom application logic is built.
+
 ![image](https://github.com/user-attachments/assets/ab5b6a68-adc4-4fc2-a7c5-334a1b170d45)
 
 ## Repository Components
