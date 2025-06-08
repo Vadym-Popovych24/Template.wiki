@@ -11,11 +11,29 @@ The Template repository serves as the initial step in the Android development pr
 ![image](https://github.com/user-attachments/assets/ab5b6a68-adc4-4fc2-a7c5-334a1b170d45)
 
 ## TemplateApp packages, Java/Kotlin Files
-![image](https://github.com/user-attachments/assets/d9da8271-c115-4083-aac0-efdfb5af446a)
+![image](https://github.com/user-attachments/assets/2aae0860-29ac-4b9d-aa4f-92c8ece1880f)
 
-### Data package
-![image](https://github.com/user-attachments/assets/fd63f687-a5ff-464c-bc31-644bec7c7381)
 
+### Data packages
+![image](https://github.com/user-attachments/assets/1afd2593-6a6b-4b53-b2ea-624c81623ff6)
+
+### Di packages
+![image](https://github.com/user-attachments/assets/70b106d2-ae2e-49d8-bc19-735af745964e)
+
+
+### Manager packages
+![image](https://github.com/user-attachments/assets/0f46f084-ed85-476d-a612-bd827794ff72)
+
+
+### Service packages
+![image](https://github.com/user-attachments/assets/d7f23016-27a0-4930-b78e-f0c10bc78e25)
+
+
+### Ui packages
+![image](https://github.com/user-attachments/assets/bbeb3263-880a-4b44-b52c-222a94de88e0)
+
+### utils packages
+![image](https://github.com/user-attachments/assets/46f37722-c9ff-4eed-930d-901daa6e88e4)
 
 
 ## Key Configuration Files
