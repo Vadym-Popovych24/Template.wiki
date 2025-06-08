@@ -13,7 +13,7 @@ The Template repository provides a basic configuration for Android applications 
 
 ## TemplateApp packages, Java/Kotlin Files
 
-Java/Kotlin Files located in the following package sources
+Java/Kotlin Files located in the following package sources:
 
 ![image](https://github.com/user-attachments/assets/2aae0860-29ac-4b9d-aa4f-92c8ece1880f)
 
