@@ -1,16 +1,19 @@
 # Welcome to the Template wiki!
 
+## Template in Android Development Workflow
+The Template repository serves as the initial step in the Android development process, providing the foundation upon which custom application logic is built.
+![image](https://github.com/user-attachments/assets/ab5b6a68-adc4-4fc2-a7c5-334a1b170d45)
+
 ## Repository Components
 
 The Template repository provides a basic configuration for Android applications with the following key components:
 
 ![image](https://github.com/user-attachments/assets/6a3dc8c2-0056-49f2-8034-aae6a7017532)
 
-## Template in Android Development Workflow
-The Template repository serves as the initial step in the Android development process, providing the foundation upon which custom application logic is built.
-![image](https://github.com/user-attachments/assets/ab5b6a68-adc4-4fc2-a7c5-334a1b170d45)
-
 ## TemplateApp packages, Java/Kotlin Files
+
+Java/Kotlin Files located in the following package sources
+
 ![image](https://github.com/user-attachments/assets/2aae0860-29ac-4b9d-aa4f-92c8ece1880f)
 
 
