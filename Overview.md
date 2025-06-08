@@ -9,6 +9,15 @@ The Template repository provides a basic configuration for Android applications 
 ## Template in Android Development Workflow
 The Template repository serves as the initial step in the Android development process, providing the foundation upon which custom application logic is built.
 ![image](https://github.com/user-attachments/assets/ab5b6a68-adc4-4fc2-a7c5-334a1b170d45)
+
+## TemplateApp packages, Java/Kotlin Files
+![image](https://github.com/user-attachments/assets/d9da8271-c115-4083-aac0-efdfb5af446a)
+
+### Data package
+![image](https://github.com/user-attachments/assets/fd63f687-a5ff-464c-bc31-644bec7c7381)
+
+
+
 ## Key Configuration Files
 
 The template includes essential configuration files that define the application's structure, dependencies, and basic properties:
