@@ -32,7 +32,7 @@ The Template repository serves as the initial step in the Android development pr
 ### Ui packages
 ![image](https://github.com/user-attachments/assets/bbeb3263-880a-4b44-b52c-222a94de88e0)
 
-### utils packages
+### Utils packages
 ![image](https://github.com/user-attachments/assets/46f37722-c9ff-4eed-930d-901daa6e88e4)
 
 
